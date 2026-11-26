@@ -155,4 +155,4 @@ Own bundle and shared bundle side by side; a `bundles.md` file declares mount po
 - No search index; fine for hundreds of notes, a hosted index is a later step.
 
 ## 10. Roadmap
-MVP 1 (this repo): shared rules, five phase agents with adapters, fourteen skills, templates, six scripts, example. Then: two bundles together (MVP 2); project module; a router agent; capture channels; MCP server (read-only) and hosting; surprise impulses and review impulses.
+MVP 1 (this repo): shared rules, five phase agents with adapters, nineteen skills, templates, six scripts, example. Then: two bundles together (MVP 2); project module; a router agent; capture channels; MCP server (read-only) and hosting; surprise impulses and review impulses.
