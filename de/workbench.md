@@ -46,6 +46,8 @@ Wissen zuerst: Eine neue Frage oder Auswertung wird eine Notiz, kein Vorhaben. E
 4. **Anonymisieren und neu schreiben.** Den Erfahrungskontext oben als eigene Notiz, ohne Organisationsnamen und Zahlen.
 5. **Zuerst Entwurf,** dann speichern. Danach darf das Vorhaben auf die Notiz verlinken (einseitig).
 
+Der Skill [`promote-undertaking`](../skills/promote-undertaking/SKILL.md) (Agent Connect) folgt diesem Ablauf, ergänzt eine Anonymisierungs-Prüfung und, wenn ein Vorhaben endet, ein Abschluss-Kondensat.
+
 ## Gehostete Projekte
 Ein Vorhaben darf ein gehostetes Assistenten-Projekt als Arbeitsraum nutzen. Die Werkbank bleibt das Zuhause und führt eine kleine Referenzdatei. Kriterium, Vorlage und Abschlussregel: [claude-project](claude-project.md).
 
@@ -53,6 +55,5 @@ Ein Vorhaben darf ein gehostetes Assistenten-Projekt als Arbeitsraum nutzen. Die
 `python tools/check.py Workbench --workbench` (oder nur der Pfad, wenn `perspective.md` `kind: workbench` sagt). Prüft Struktur und Review-Status wie bei Notizen, erlaubt Links `../<Notizen-Ordner>/…` und meldet `visibility:`.
 
 ## Noch nicht gebaut
-- Ein Beförderungs-Skill, der den obigen Ablauf automatisiert (Vorhaben → Notiz-Entwurf, mit Anonymisierungs-Prüfung).
 - Skills rund um Vorhaben: Briefing, To-dos, Plan, Präsentation.
 - Eine Backup-Regel für eine Werkbank, die nur auf einem Gerät liegt: das entscheidet die Besitzerin oder der Besitzer.
