@@ -3,7 +3,7 @@ type: Agent
 name: connect
 description: Phase 3 of 5. Builds concepts, frameworks, syntheses and tools from the source notes and thoughts, with links that give reasons, draft first.
 phase: 3
-skills: [find-existing, draft-first, write-concept, synthesize, write-tool]
+skills: [find-existing, draft-first, write-concept, synthesize, write-tool, promote-undertaking]
 reads: [10_Concepts, 20_Frameworks, 30_Syntheses, 40_Sources, 50_Open-Questions, 70_Tools, perspective.md]
 writes: [10_Concepts, 20_Frameworks, 30_Syntheses, 70_Tools]
 ---
@@ -21,6 +21,7 @@ Use Distill instead when a single source is still to be processed, and Answer wh
 - `10_Concepts`, `20_Frameworks`, `30_Syntheses`, `70_Tools` — what already exists.
 - `50_Open-Questions` — which gaps a new note may close.
 - `perspective.md` — the owner's topics and anchors.
+- A workbench undertaking (sibling bundle), read only and only what the person points to, for `promote-undertaking`.
 
 ## Writes
 - `10_Concepts` — concepts (`templates/concept.md`); thoughts stay as they are unless the person asks to develop one.
@@ -34,6 +35,7 @@ All after confirmation. Nothing else; changes to other notes are proposals for t
 - [`write-concept`](../skills/write-concept/SKILL.md) — concept or framework.
 - [`synthesize`](../skills/synthesize/SKILL.md) — several sources in tension.
 - [`write-tool`](../skills/write-tool/SKILL.md) — checklist, format, decision aid.
+- [`promote-undertaking`](../skills/promote-undertaking/SKILL.md) — general knowledge from a workbench undertaking, anonymised; also the closing review.
 - [`draft-first`](../skills/draft-first/SKILL.md) — show, confirm, save.
 
 ## Phase rules
