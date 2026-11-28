@@ -19,7 +19,7 @@ flowchart TB
   subgraph Core["Core (this repo, no knowledge)"]
     AG["AGENTS.md<br/>shared rules, the loop"]
     AN["agents/ capture, distill, connect,<br/>answer, maintain<br/>(+ thin tool adapters)"]
-    SK["skills/ 19 procedures<br/>in plain Markdown"]
+    SK["skills/ 20 procedures<br/>in plain Markdown"]
     TP["templates/<br/>note types, agent"]
     CK["tools/check.py<br/>structure, OKF, agents"]
     PK["tools/pack.py<br/>bundle into one file"]
@@ -70,14 +70,14 @@ Strict separation: **data** (Markdown) · **rules** (`AGENTS.md`) · **roles** (
 
 **Adapters**: `.github/agents/<name>.agent.md` (GitHub Copilot) and `.claude/agents/<name>.md` (Claude Code) hold only the tool's frontmatter and one line pointing to `AGENTS.md` and the neutral agent file. Their `tools:` are derived from the agent's write scope: all agents read, search and edit; only Maintain may run commands, and Capture may run `tools/zotero_highlights.py` and nothing else. Folder-level write limits cannot be enforced by these tools; they are declared in the agent file and checked in the acceptance test. `.vscode/settings.json` points VS Code to `skills/`.
 
-**`skills/`**: nineteen procedures, named verb-object, shared where useful:
+**`skills/`**: twenty procedures, named verb-object, shared where useful:
 | Skill | Used by |
 |---|---|
 | `capture-inbox`, `capture-thought`, `capture-zotero` | Capture |
 | `find-existing` | Capture, Distill, Connect |
 | `draft-first` | Distill, Connect |
 | `distill-source` | Distill |
-| `write-concept`, `synthesize`, `write-tool` | Connect |
+| `write-concept`, `synthesize`, `write-tool`, `promote-undertaking` | Connect |
 | `answer-from-notes`, `record-open-question` | Answer |
 | `run-check`, `review-notes`, `triage-open-links` | Maintain |
 | `map-frontier`, `discover-connections`, `inspire` | Explore |
@@ -126,7 +126,7 @@ sequenceDiagram
 Without file access: `python tools/pack.py <bundle> -k <keywords> -a answer`, then upload or paste `pack.md` instead of the first two arrows.
 
 ## 6. Several bundles (MVP 2, not built)
-Own bundle and shared bundle side by side; a `bundles.md` file declares mount points and access (read / write). The checker will flag any link from a shared to an own bundle. Contributions flow upward by **promotion** (generalise, pseudonymise, move up; pull request or inbox file). The first part is built as the **workbench**: a second bundle for undertakings that links one way into the notes (`kind: workbench`, `check.py --workbench`, `export.py` refuses it; see [workbench.md](workbench.md)). The promotion skill and a hand-over package are not built yet.
+Own bundle and shared bundle side by side; a `bundles.md` file declares mount points and access (read / write). The checker will flag any link from a shared to an own bundle. Contributions flow upward by **promotion** (generalise, pseudonymise, move up; pull request or inbox file). The first part is built as the **workbench**: a second bundle for undertakings that links one way into the notes (`kind: workbench`, `check.py --workbench`, `export.py` refuses it; see [workbench.md](workbench.md)). Promotion from an undertaking is the skill `promote-undertaking`; a hand-over package to a shared bundle is not built yet.
 
 ## 7. Visibility and safety
 - `visibility:` per note (private | team | public); missing means private. By default only `public` notes are exported; the owner's export profile may allow `team` notes or approve notes by name (an agent never widens a profile).
@@ -155,4 +155,4 @@ Own bundle and shared bundle side by side; a `bundles.md` file declares mount po
 - No search index; fine for hundreds of notes, a hosted index is a later step.
 
 ## 10. Roadmap
-MVP 1 (this repo): shared rules, five phase agents with adapters, nineteen skills, templates, six scripts, example. Then: two bundles together (MVP 2); project module; a router agent; capture channels; MCP server (read-only) and hosting; surprise impulses and review impulses.
+MVP 1 (this repo): shared rules, five phase agents with adapters, twenty skills, templates, six scripts, example. Then: two bundles together (MVP 2); project module; a router agent; capture channels; MCP server (read-only) and hosting; surprise impulses and review impulses.

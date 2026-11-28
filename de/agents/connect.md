@@ -17,6 +17,7 @@ Stattdessen Distill, wenn eine einzelne Quelle noch zu verarbeiten ist; Answer, 
 - `10_Concepts`, `20_Frameworks`, `30_Syntheses`, `70_Tools` — was schon existiert.
 - `50_Open-Questions` — welche Lücken eine neue Notiz schliessen könnte.
 - `perspective.md` — Themen und Ankerpunkte der Besitzerin.
+- Ein Werkbank-Vorhaben (Geschwister-Bundle), nur lesend und nur, worauf die Person zeigt, für `promote-undertaking`.
 
 ## Schreibt
 - `10_Concepts` — Konzepte (`templates/concept.md`); Gedanken bleiben, wie sie sind, ausser die Person will einen ausarbeiten.
@@ -30,6 +31,7 @@ Alles nach Bestätigung. Sonst nichts; Änderungen an anderen Notizen sind Vorsc
 - [`write-concept`](../../skills/write-concept/SKILL.md) — Konzept oder Framework.
 - [`synthesize`](../../skills/synthesize/SKILL.md) — mehrere Quellen in Spannung.
 - [`write-tool`](../../skills/write-tool/SKILL.md) — Checkliste, Format, Entscheidungshilfe.
+- [`promote-undertaking`](../../skills/promote-undertaking/SKILL.md) — allgemeines Wissen aus einem Werkbank-Vorhaben, anonymisiert; auch der Abschluss-Rückblick.
 - [`draft-first`](../../skills/draft-first/SKILL.md) — zeigen, bestätigen lassen, speichern.
 
 ## Phasenregeln
