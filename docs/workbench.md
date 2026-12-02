@@ -43,6 +43,9 @@ Knowledge first: a new question or analysis becomes a note, not an undertaking. 
 
 The skill [`promote-undertaking`](../skills/promote-undertaking/SKILL.md) (agent Connect) follows this procedure, adds an anonymisation check and, when an undertaking ends, a closing digest.
 
+## Hosted projects
+An undertaking may use a hosted assistant project as a working space. The workbench stays the home and keeps a small reference file. Criterion, template and closing rule: [claude-project](claude-project.md).
+
 ## Check
 `python tools/check.py Workbench --workbench` (or just the path, when `perspective.md` says `kind: workbench`). It checks structure and review status like for notes, allows `../<notes-folder>/…` links, and reports `visibility:`.
 

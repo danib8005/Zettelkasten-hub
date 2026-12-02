@@ -48,6 +48,9 @@ Wissen zuerst: Eine neue Frage oder Auswertung wird eine Notiz, kein Vorhaben. E
 
 Der Skill [`promote-undertaking`](../skills/promote-undertaking/SKILL.md) (Agent Connect) folgt diesem Ablauf, ergänzt eine Anonymisierungs-Prüfung und, wenn ein Vorhaben endet, ein Abschluss-Kondensat.
 
+## Gehostete Projekte
+Ein Vorhaben darf ein gehostetes Assistenten-Projekt als Arbeitsraum nutzen. Die Werkbank bleibt das Zuhause und führt eine kleine Referenzdatei. Kriterium, Vorlage und Abschlussregel: [claude-project](claude-project.md).
+
 ## Prüfung
 `python tools/check.py Workbench --workbench` (oder nur der Pfad, wenn `perspective.md` `kind: workbench` sagt). Prüft Struktur und Review-Status wie bei Notizen, erlaubt Links `../<Notizen-Ordner>/…` und meldet `visibility:`.
 
