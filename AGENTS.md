@@ -22,7 +22,7 @@ An agent file names its role, what it reads and writes, its skills (`skills/<nam
 Format: plain Markdown with YAML frontmatter, aligned with the Open Knowledge Format (see [docs/standards.md](docs/standards.md)). The owner's perspective (topics, anchors, authors, language) is in `perspective.md`; read it for substantive work, not for plain maintenance.
 
 ## Structure
-`00_Inbox` unprocessed captures · `10_Concepts` concepts and thoughts · `20_Frameworks` · `30_Syntheses` · `40_Sources` source notes · `50_Open-Questions` open questions, link verdicts · `70_Tools` checklists, formats, decision aids · `95_System` templates, system notes. Create only the folders you need. `index.md` and `log.md` are reserved file names (optional overview and change history).
+`00_Inbox` unprocessed captures · `10_Concepts` concepts and thoughts · `20_Frameworks` · `30_Syntheses` · `40_Sources` source notes · `45_Data` datasets used as sources (one folder each) · `50_Open-Questions` open questions, link verdicts · `70_Tools` checklists, formats, decision aids · `95_System` templates, system notes. Create only the folders you need. `index.md` and `log.md` are reserved file names (optional overview and change history).
 
 ## Workbench (optional second bundle)
 A workbench holds the owner's undertakings (projects, assignments, preparations) in a bundle of its own, beside the notes bundle and never inside it. Details: [docs/workbench.md](docs/workbench.md).
@@ -32,7 +32,7 @@ A workbench holds the owner's undertakings (projects, assignments, preparations)
 - A workbench is marked `kind: workbench` in its `perspective.md`; `tools/export.py` refuses it. Personal reflections stay out of any work tool.
 
 ## Note types
-Templates: `templates/<name>.md` (single source). The type is set in the frontmatter as `type:`; its value is free text (English or German). Capture · Thought (raw idea) · Concept (1–2 pages) · Framework (3–5 pages) · Synthesis · Source · Tool · Open question.
+Templates: `templates/<name>.md` (single source). The type is set in the frontmatter as `type:`; its value is free text (English or German). Capture · Thought (raw idea) · Concept (1–2 pages) · Framework (3–5 pages) · Synthesis · Source · Tool · Open question · Data (the README of a dataset).
 
 ## Conventions
 - File names: lowercase-with-hyphens.md, no umlauts (ä→ae). Source notes: `lastname-year-shorttitle.md`.
@@ -42,6 +42,7 @@ Templates: `templates/<name>.md` (single source). The type is set in the frontma
 - Language: set in `perspective.md` (`language:`). Notes keep the language of their source; you answer in the language of the question.
 - Annotation markers, in the bundle's language: your own note (`📝 Your note:` / `📝 Deine Notiz:`), synthesis (`📝 Synthesis:`), agent addition (`📝 Agent:`). Never mix them.
 - Review status at the end of each note: created, last review, ✓ current / ⚠️ outdated / 🔄 under revision. Initials per author; each agent signs with its own tag (`agent:capture`, `agent:distill`, …).
+- Data: a dataset you think and cite with goes in `45_Data/<name>/`: the data as CSV (UTF-8, comma, decimal point), a `datapackage.json` (Frictionless Data Package: source, licence, fields) and a `README.md` (`type: Data`) with origin, licence and caveats. The source note links the README and quotes only the values it argues with; the CSV is the reference, any spreadsheet a working copy. Exports and archives to process are not data: they stay outside the notes (e.g. `99_Raw-Data`).
 - People: source notes use real names; project and reflection notes use a role or an agreed abbreviation. If you pseudonymise, keep the key table outside any exportable note and never export it. Pseudonymisation is not anonymisation.
 
 ## Quality principles (all phases)
