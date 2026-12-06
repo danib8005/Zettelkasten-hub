@@ -10,6 +10,7 @@ Principle: **open, portable standards over proprietary conventions.** A bundle m
 | Agents | `agents/<phase>.md` (Markdown with frontmatter `type: Agent`, `name`, `description`, `phase`, `skills`, `reads`, `writes`) | One role per phase, tool-neutral. Thin adapters for tools that list agents: `.github/agents/<name>.agent.md` (GitHub Copilot) and `.claude/agents/<name>.md` (Claude Code); they only point to the neutral file and restrict tools. |
 | Procedures | `skills/<name>/SKILL.md` (Markdown with frontmatter `name`, `description`) | Written as plain instructions. "Follow `skills/answer-from-notes`" works in any agent; nothing needs a skill loader. VS Code finds them through `.vscode/settings.json`. |
 | Versioning and contribution | Git | History is the audit trail; contributions by pull request or inbox file. |
+| Datasets | **Frictionless Data Package** (`datapackage.json`) with CSV (UTF-8, comma, decimal point) | One folder per dataset in `45_Data/`: the CSV, its `datapackage.json` (source, licence, fields) and a Markdown README with `type: Data`. Readable by spreadsheets, R, Python and agents without this repository. |
 | Diagrams | Mermaid inside Markdown | Rendered by GitHub; the source stays readable text. |
 | Code | Python 3, standard library only | No dependencies, no build step. |
 | Licences | SPDX identifiers `Apache-2.0` (code), `CC-BY-4.0` (content) | Two licence files, see the README. |

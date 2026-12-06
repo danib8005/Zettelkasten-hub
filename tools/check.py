@@ -25,7 +25,7 @@ LOC_RE = re.compile(r"\bLoc\.\s?\d|\bS\.\s?\d")
 PUBLIC_VALUES = {"öffentlich", "public"}
 THOUGHT_TYPES = {"gedanke", "thought"}
 RAW_IDEA_SECTIONS = {"rohidee", "raw idea"}
-BUNDLE_FOLDERS = {"00_Inbox", "10_Concepts", "20_Frameworks", "30_Syntheses", "40_Sources",
+BUNDLE_FOLDERS = {"00_Inbox", "10_Concepts", "20_Frameworks", "30_Syntheses", "40_Sources", "45_Data",
                   "50_Open-Questions", "70_Tools", "95_System"}
 AGENT_FIELDS = ("type", "name", "description", "phase", "skills", "reads", "writes")
 AGENT_SECTIONS = ("Role", "Goal and when to use", "Reads", "Writes", "Skills",
