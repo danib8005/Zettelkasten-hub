@@ -65,4 +65,4 @@ Then pick the `answer` agent (or tell your agent *"Follow agents/answer.md."*) a
 English is the main language; German translations of the system documents are in `de/` and `README.de.md`. Notes stay in the language of their source. The example bundle is German and exists once.
 
 ## License
-Code in `tools/`: Apache 2.0 ([`LICENSE`](LICENSE)). All texts, templates, skills, documentation and the example bundle: CC BY 4.0 ([`LICENSE-CONTENT`](LICENSE-CONTENT)). Example notes are by Daniel Boos; where Claude wrote the original text this is stated as "DB+Claude".
+Code in `tools/`: Apache 2.0 ([`LICENSE`](LICENSE)). All texts, templates, skills, documentation and the example bundle: CC BY 4.0 ([`LICENSE-CONTENT`](LICENSE-CONTENT)), © 2026 Daniel Boos (danib8005) and contributors. Example notes are by Daniel Boos; where Claude wrote the original text this is stated as "DB+Claude".
