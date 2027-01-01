@@ -27,6 +27,8 @@
     "templates/synthesis.md",
     "templates/source-lightweight.md",
     "templates/source-full.md",
+    "templates/source-artefact.md",
+    "templates/collection.md",
     "templates/tool.md",
     "templates/data.md",
     "templates/undertaking.md",

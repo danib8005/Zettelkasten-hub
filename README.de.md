@@ -5,7 +5,7 @@ translation_of: README.md
 <!-- Deutsche Übersetzung, nicht massgebend. Massgebend ist die englische README.md. -->
 # Zettelkasten-Hub
 
-Ein kleines, werkzeugneutrales System für eine Wissensbasis, die **belegt antwortet, ihre Lücken kennt und mit anderen zusammen wachsen kann**. Einfache Markdown-Notizen, eine gemeinsame Regeldatei (`AGENTS.md`), fünf Phasen-Agenten mit zwanzig Verfahren, zwölf Vorlagen, sechs Skripte. Keine Bindung an einen Anbieter: Es läuft mit jedem Agenten, der Dateien lesen kann, und mit Chat-Werkzeugen über eine gebündelte Datei.
+Ein kleines, werkzeugneutrales System für eine Wissensbasis, die **belegt antwortet, ihre Lücken kennt und mit anderen zusammen wachsen kann**. Einfache Markdown-Notizen, eine gemeinsame Regeldatei (`AGENTS.md`), fünf Phasen-Agenten mit zwanzig Verfahren, siebzehn Vorlagen, sechs Skripte. Keine Bindung an einen Anbieter: Es läuft mit jedem Agenten, der Dateien lesen kann, und mit Chat-Werkzeugen über eine gebündelte Datei.
 
 > Stand: MVP 1, in Arbeit. Noch nicht von anderen Personen als dem Autor getestet.
 
@@ -49,7 +49,7 @@ Du wählst den Agenten; jeder schlägt am Ende den nächsten vor. Schreibende Ag
 Notizen sind Markdown mit YAML-Frontmatter und als Bundle nach dem [Open Knowledge Format](de/standards.md) organisiert (geprüft von `tools/check.py`); Regeln stehen in `AGENTS.md`; Agenten und Verfahren sind Markdown-Dateien; Versionierung läuft über Git. Einzelheiten und Abweichungen: [de/standards.md](de/standards.md). Wie die Teile zusammenspielen: [de/architecture.md](de/architecture.md). Projekte und Aufträge liegen in einem eigenen Bundle, der [Werkbank](de/workbench.md).
 
 ## Notiz-Typen
-Capture, Gedanke, Konzept, Framework, Synthese, Source (leicht oder vollständig), Tool, Offene Frage. Vorlagen in [`templates/`](templates/) (deutsch: [`de/templates/`](de/templates/)), dazu die Vorlage für Agenten-Dateien.
+Capture, Gedanke, Konzept, Framework, Synthese, Source (leicht, vollständig oder Artefakt), Tool, Offene Frage, Daten, Sammlung. Vorlagen in [`templates/`](templates/) (deutsch: [`de/templates/`](de/templates/)), dazu die Vorlage für Agenten-Dateien.
 
 ## Der 30-Minuten-Weg
 Siehe die [Anleitung](de/guide.md) (deutsch) bzw. [guide](docs/guide.md) (massgebend, englisch). [Diagramme](docs/diagrams.md) zeigen Schichten, die Schleife und den Weg vom Klonen zur ersten Antwort.

@@ -25,7 +25,7 @@ Use Connect instead when several sources are to be brought together, and Capture
 - The source itself, as the person provides it.
 
 ## Writes
-- `40_Sources` — source notes (`templates/source-lightweight.md`, or `templates/source-full.md` for dense books and reports), after confirmation.
+- `40_Sources` — source notes (`templates/source-lightweight.md`, `templates/source-full.md` for dense books and reports, `templates/source-artefact.md` for artefacts) and collections (`templates/collection.md`), after confirmation.
 Nothing else. Changes to other notes are proposals for the agent that owns them.
 
 ## Skills

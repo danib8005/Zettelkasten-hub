@@ -37,7 +37,9 @@ Eine Werkbank hält die Vorhaben der Besitzerin oder des Besitzers (Projekte, Au
 - Eine Werkbank ist in ihrer `perspective.md` mit `kind: workbench` markiert; `tools/export.py` verweigert sie. Persönliche Reflexionen bleiben aus jedem Arbeitswerkzeug.
 
 ## Notiz-Typen
-Vorlagen in `templates/<name>.md`; der Typ steht im Frontmatter als `type:` (freier Text, englisch oder deutsch). Capture · Gedanke · Konzept (1–2 Seiten) · Framework (3–5 Seiten) · Synthese · Source · Tool · Offene Frage · Daten (README eines Datensatzes).
+Vorlagen in `templates/<name>.md`; der Typ steht im Frontmatter als `type:` (freier Text, englisch oder deutsch). Capture · Gedanke · Konzept (1–2 Seiten) · Framework (3–5 Seiten) · Synthese · Source · Tool · Offene Frage · Daten (README eines Datensatzes) · Index (eine Sammlung).
+- Artefakte (Anwendungen, Visualisierungen, Exponate) zeigen etwas, statt zu argumentieren: eine kurze Source Note mit `templates/source-artefact.md`. Eine eigene Notiz nur bei einem eigenen Gedanken der Person oder wenn das Artefakt zitiert wird, sonst eine Zeile in einer Sammlung.
+- Sammlungen (`templates/collection.md`, `40_Sources/sammlung-<thema>.md`) bündeln Links zu einem Thema, ab drei Einträgen, mit einer Frage oben und dem Zweck pro Zeile. Sie sind Verzeichnisse: Zitiert werden die Einträge, nie die Sammlung. Wer sie auswertet, schreibt eine Synthese, ein Framework oder einen Gedanken.
 
 ## Konventionen
 - Dateinamen: klein-mit-bindestrichen.md, keine Umlaute (ä→ae); Source Notes `nachname-jahr-kurztitel.md`.

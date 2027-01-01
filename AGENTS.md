@@ -32,7 +32,9 @@ A workbench holds the owner's undertakings (projects, assignments, preparations)
 - A workbench is marked `kind: workbench` in its `perspective.md`; `tools/export.py` refuses it. Personal reflections stay out of any work tool.
 
 ## Note types
-Templates: `templates/<name>.md` (single source). The type is set in the frontmatter as `type:`; its value is free text (English or German). Capture · Thought (raw idea) · Concept (1–2 pages) · Framework (3–5 pages) · Synthesis · Source · Tool · Open question · Data (the README of a dataset).
+Templates: `templates/<name>.md` (single source). The type is set in the frontmatter as `type:`; its value is free text (English or German). Capture · Thought (raw idea) · Concept (1–2 pages) · Framework (3–5 pages) · Synthesis · Source · Tool · Open question · Data (the README of a dataset) · Index (a collection).
+- Artefacts (applications, visualisations, exhibits) show something instead of arguing: a short source note with `templates/source-artefact.md`. They get their own note only with a thought of the owner's or when cited; otherwise one line in a collection.
+- Collections (`templates/collection.md`, `40_Sources/collection-<topic>.md`) gather links on one topic, from three entries, with a question at the top and a purpose per line. They are directories: cite the entries, never the collection. An evaluation of one becomes a synthesis, framework or thought.
 
 ## Conventions
 - File names: lowercase-with-hyphens.md, no umlauts (ä→ae). Source notes: `lastname-year-shorttitle.md`.
