@@ -21,7 +21,7 @@ Stattdessen Connect, wenn mehrere Quellen zusammengeführt werden; Capture, wenn
 - Die Quelle selbst, so wie die Person sie bereitstellt.
 
 ## Schreibt
-- `40_Sources` — Source Notes (`templates/source-lightweight.md`, für dichte Bücher und Reports `templates/source-full.md`), nach Bestätigung.
+- `40_Sources` — Source Notes (`templates/source-lightweight.md`, für dichte Bücher und Reports `templates/source-full.md`, für Artefakte `templates/source-artefact.md`) und Sammlungen (`templates/collection.md`), nach Bestätigung.
 Sonst nichts. Änderungen an anderen Notizen sind Vorschläge für den Agenten, dem sie gehören.
 
 ## Skills
