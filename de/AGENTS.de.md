@@ -27,7 +27,7 @@ Eine Agenten-Datei nennt Rolle, was gelesen und geschrieben wird, die Skills (`s
 Format: Markdown mit YAML-Frontmatter nach dem Open Knowledge Format (siehe [de/standards.md](standards.md)). Die Perspektive der Besitzerin oder des Besitzers (Themen, Ankerpunkte, Autorinnen, Sprache) steht in `perspective.md`; für inhaltliche Arbeit lesen, nicht für reine Wartung.
 
 ## Struktur
-`00_Inbox` Unverarbeitetes · `10_Concepts` Konzepte und Gedanken · `20_Frameworks` · `30_Syntheses` · `40_Sources` Source Notes · `50_Open-Questions` offene Fragen, Link-Verdikte · `70_Tools` Checklisten, Formate, Entscheidungshilfen · `95_System` Vorlagen, Systemnotizen. Nur anlegen, was nötig ist. `index.md` und `log.md` sind reservierte Dateinamen (optional).
+`00_Inbox` Unverarbeitetes · `10_Concepts` Konzepte und Gedanken · `20_Frameworks` · `30_Syntheses` · `40_Sources` Source Notes · `45_Data` Datensätze als Quellen (je ein Ordner) · `50_Open-Questions` offene Fragen, Link-Verdikte · `70_Tools` Checklisten, Formate, Entscheidungshilfen · `95_System` Vorlagen, Systemnotizen. Nur anlegen, was nötig ist. `index.md` und `log.md` sind reservierte Dateinamen (optional).
 
 ## Werkbank (optionales zweites Bundle)
 Eine Werkbank hält die Vorhaben der Besitzerin oder des Besitzers (Projekte, Aufträge, Vorbereitungen) in einem eigenen Bundle, neben dem Notizen-Bundle und nie darin. Details: [de/workbench.md](workbench.md).
@@ -37,7 +37,7 @@ Eine Werkbank hält die Vorhaben der Besitzerin oder des Besitzers (Projekte, Au
 - Eine Werkbank ist in ihrer `perspective.md` mit `kind: workbench` markiert; `tools/export.py` verweigert sie. Persönliche Reflexionen bleiben aus jedem Arbeitswerkzeug.
 
 ## Notiz-Typen
-Vorlagen in `templates/<name>.md`; der Typ steht im Frontmatter als `type:` (freier Text, englisch oder deutsch). Capture · Gedanke · Konzept (1–2 Seiten) · Framework (3–5 Seiten) · Synthese · Source · Tool · Offene Frage.
+Vorlagen in `templates/<name>.md`; der Typ steht im Frontmatter als `type:` (freier Text, englisch oder deutsch). Capture · Gedanke · Konzept (1–2 Seiten) · Framework (3–5 Seiten) · Synthese · Source · Tool · Offene Frage · Daten (README eines Datensatzes).
 
 ## Konventionen
 - Dateinamen: klein-mit-bindestrichen.md, keine Umlaute (ä→ae); Source Notes `nachname-jahr-kurztitel.md`.
@@ -47,6 +47,7 @@ Vorlagen in `templates/<name>.md`; der Typ steht im Frontmatter als `type:` (fre
 - Sprache: laut `perspective.md` (`language:`); Notizen bleiben in der Sprache der Quelle; Antworten in der Sprache der Frage.
 - Annotationen: `📝 Deine Notiz:`, `📝 Synthese:`, `📝 Agent:`; nie vermischen.
 - Review-Status am Ende jeder Notiz: erstellt, letztes Review, ✓ aktuell / ⚠️ veraltet / 🔄 in Überarbeitung. Kürzel pro Person; jeder Agent zeichnet mit eigenem Tag (`agent:capture`, `agent:distill`, …).
+- Daten: Ein Datensatz, mit dem du denkst und den du zitierst, liegt in `45_Data/<name>/`: die Daten als CSV (UTF-8, Komma, Dezimalpunkt), ein `datapackage.json` (Frictionless Data Package: Quelle, Lizenz, Felder) und ein `README.md` (`type: Daten`) mit Herkunft, Lizenz und Vorbehalten. Die Source Note verlinkt das README und zitiert nur die Werte, mit denen sie argumentiert; die CSV ist die Referenz, eine Tabellenkalkulation nur Arbeitskopie. Exporte und Archive, die noch verarbeitet werden, sind keine Daten: Sie bleiben ausserhalb der Notizen (z. B. `99_Raw-Data`).
 - Personen: Source Notes mit echten Namen; Projekt- und Reflexionsnotizen mit Rolle oder vereinbartem Kürzel. Bei Pseudonymen die Schlüsseltabelle ausserhalb jeder exportierbaren Notiz halten und nie exportieren. Pseudonymisierung ist keine Anonymisierung.
 
 ## Qualitätsprinzipien (alle Phasen)
