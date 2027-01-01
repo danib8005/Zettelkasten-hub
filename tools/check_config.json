@@ -5,6 +5,7 @@
     "20_Frameworks",
     "30_Syntheses",
     "40_Sources",
+    "45_Data",
     "50_Open-Questions",
     "70_Tools"
   ],
@@ -26,7 +27,10 @@
     "templates/synthesis.md",
     "templates/source-lightweight.md",
     "templates/source-full.md",
+    "templates/source-artefact.md",
+    "templates/collection.md",
     "templates/tool.md",
+    "templates/data.md",
     "templates/undertaking.md",
     "templates/perspective.md",
     "templates/agent.md",

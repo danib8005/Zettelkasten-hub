@@ -1,6 +1,6 @@
 # Zettelkasten-Hub
 
-A small, tool-neutral system for a knowledge base that **answers with sources, knows its gaps and can grow together with others**. Plain Markdown notes, one shared rules file (`AGENTS.md`), five phase agents with twenty procedures, twelve templates, six scripts. No lock-in: it works with any agent that can read files, and with chat tools via a single bundled file.
+A small, tool-neutral system for a knowledge base that **answers with sources, knows its gaps and can grow together with others**. Plain Markdown notes, one shared rules file (`AGENTS.md`), five phase agents with twenty procedures, seventeen templates, six scripts. No lock-in: it works with any agent that can read files, and with chat tools via a single bundled file.
 
 > Status: MVP 1, work in progress. Not yet tested by people other than the author. German translation: [README.de.md](README.de.md).
 
@@ -44,7 +44,7 @@ You pick the agent; each one ends by suggesting the next. Writing agents also su
 Notes are Markdown with YAML frontmatter, organised as an [Open Knowledge Format](docs/standards.md) bundle (checked by `tools/check.py`); rules are in `AGENTS.md`; agents and procedures are Markdown files; versioning is Git. Details and where we deviate: [docs/standards.md](docs/standards.md). How the parts fit together: [docs/architecture.md](docs/architecture.md). Projects and assignments live in a separate bundle, the [workbench](docs/workbench.md).
 
 ## Note types
-Capture, Thought, Concept, Framework, Synthesis, Source (lightweight or full), Tool, Open question. Templates are in [`templates/`](templates/), together with the template for agent files.
+Capture, Thought, Concept, Framework, Synthesis, Source (lightweight, full or artefact), Tool, Open question, Data, Collection. Templates are in [`templates/`](templates/), together with the template for agent files.
 
 ## 30-minute path
 Follow the [guide](docs/guide.md): clone, fill in `perspective.md`, write your first source note and concept, ask your first question, run the check. [Diagrams](docs/diagrams.md) show the layers, the loop and the way from clone to first answer.
@@ -65,4 +65,4 @@ Then pick the `answer` agent (or tell your agent *"Follow agents/answer.md."*) a
 English is the main language; German translations of the system documents are in `de/` and `README.de.md`. Notes stay in the language of their source. The example bundle is German and exists once.
 
 ## License
-Code in `tools/`: Apache 2.0 ([`LICENSE`](LICENSE)). All texts, templates, skills, documentation and the example bundle: CC BY 4.0 ([`LICENSE-CONTENT`](LICENSE-CONTENT)). Example notes are by Daniel Boos; where Claude wrote the original text this is stated as "DB+Claude".
+Code in `tools/`: Apache 2.0 ([`LICENSE`](LICENSE)). All texts, templates, skills, documentation and the example bundle: CC BY 4.0 ([`LICENSE-CONTENT`](LICENSE-CONTENT)), © 2026 Daniel Boos (danib8005) and contributors. Example notes are by Daniel Boos; where Claude wrote the original text this is stated as "DB+Claude".
