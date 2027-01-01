@@ -52,6 +52,7 @@ Templates: `templates/<name>.md` (single source). The type is set in the frontma
 1. **Answer with sources.** Every statement names its origin; name gaps; mark interpretation and hypotheses as such. Literature the owner knows but that has no source note is labelled «prior knowledge» (not in the notes).
 2. **Precise and simple.** Core statement first, in one sentence. One standard definition per concept: link instead of redefining.
 6. **Knowledge first.** A question, an analysis or a thought becomes a note first (concept, thought, framework or synthesis; with `Question:`, `Status:` and a «Development» section if it keeps evolving). An undertaking exists only for an assignment, a date or a result outside the notes. Put the experience context at the top of the note, anonymised, as your own note.
+Who words a note depends on its type: source notes the agent, from the owner's highlights; concepts and frameworks the agent, with the core statement confirmed or reworded by the owner; thoughts the owner (see `skills/draft-first`).
 Principles 3–5 apply to single phases and are in the agent files.
 
 ## Tools
